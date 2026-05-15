@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../../fef/setup/CansuHouseSetup/CansuHouseSetup.vdproj" Type="Installer" />
+  <Project Path="CansuHouse/CansuHouse.csproj" Id="ac45efaa-d3f4-4a9c-b6ff-678f44200fee" />
+</Solution>
